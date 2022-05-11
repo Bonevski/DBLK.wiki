@@ -12,6 +12,7 @@ that much. We dident use Scrum Sprints in this phase of the project, which
 could have helped us getting a better look for the scope of this phase.
 
 On the evening of May 11th i am trying to work all the Work into one coherent Wiki.
+Making the text into a formated text isnt that easy. 
 
 Sasha Wrote:
 Zu Beginn wurde sich die zu lösende Problematik angeschaut und diskutiert. Dann überlegte man wie man mithilfe des Raumbuchungssystem dies verbessern bzw. lösen kann. Dabei wurde nicht nur auf ein Nutzer/User wert gelegt sondern versucht es mehr für die Hochschule zu verallgemeinern. Bedeutet wir nicht nur die Studierenden sondern auch die Dozenten/Mitarbeiter der Fachhochschule ein Nutzen aus dem System ziehen können.
