@@ -1,12 +1,12 @@
 Kontaktdaten:
 
-Bonevski, Sasha   | Bonevski.sasha@fh-swf.de
+Bonevski, Sasha    | Bonevski.sasha@fh-swf.de
 
-Lange, Stefan     | Lange.Iserlohn@web.de
+Lange, Stefan         | Lange.Iserlohn@web.de
 
-Knips, Christoph  | Knips.christoph@fh-swf.de
+Knips, Christoph   | Knips.christoph@fh-swf.de
 
-Demir, Firat      | Demir.firat@fh-swf.de
+Demir, Firat          | Demir.firat@fh-swf.de
 
 
 Slack-Channel:
