@@ -22,7 +22,7 @@ Im Rahmen des Praktikums wird sich auf die Ausführbarkeit auf Java Compilern be
 **Wartbarkeit**
 Code und Funktionen sollen in vernünftigem Maße kommentiert werden. 
 
-Übertragbarkeit
+**Übertragbarkeit**
 Es ist nicht geplant, das die Software ausserhalb der Fh SWF Hagen benutzt wird. Sollte Sie erfolgreich sein, wären die anderen Standorte der FH vielleicht interessiert, das System zu übernehmen. Andere Hochschulen mit einem HisOne System könnten auch interessiert sein.
 Das Sytem könnte auch für Tischreservierungen oder Kinoreservierung umgebaut werden.
 
