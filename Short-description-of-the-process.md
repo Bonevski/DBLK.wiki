@@ -8,7 +8,7 @@ We took the List of Artifacts and saw we had four topics.
 So as a team of four we decided to give one Topic to every Teammember.
 After the Slack Setup and the next Lab on May 4th, we discoverd, that that wasn't 
 the ideal choice, cause we didn't see that the Topics would relate to each other 
-that much. We dident use Scrum Sprints in this phase of the project, which 
+that much. We didn't use Scrum Sprints in this phase of the project, which 
 could have helped us getting a better look for the scope of this phase.
 
 On the evening of May 11th i am trying to work all the Work into one coherent Wiki.
