@@ -2,7 +2,6 @@
 Die Ermittlung der Use Cases und die Verständigung auf Primary Use Cases erfolgte gemeinsam. Dabei wurde diskutiert, welche Akteure und Use Cases es geben soll und wer was Ausführen darf. Danach einigten wir uns auf vier Primary Use Cases. 
 
 Das [Use.Case.Diagramm-1.pdf](https://github.com/Bonevski/DBLK/files/8672891/Use.Case.Diagramm-1.pdf) wurde nach den Regeln aus der Vorlesung (SE03_RE_II) erstellt und Die Detailed Primary Use Cases entlang der Angaben in der Übung (LAB04_RE_II). Aus dem zur Verfügung gestellten Beispiel Add Job wurde nichts übernommen, da die gewählten Use Cases deutlich einfacher gehalten sind.
-[Use.Case.Diagramm-1.pdf](https://github.com/Bonevski/DBLK/files/8672891/Use.Case.Diagramm-1.pdf)
 
 ***
 ## **Detailed Primary Use Cases**
