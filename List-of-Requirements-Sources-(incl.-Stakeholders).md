@@ -161,4 +161,4 @@ Robin https://robinpowered.com/pricing
 Future adjacent systems
 VPIS, Android, IOS, Browsers
  
-[Back to 1. Abgabe](https://github.com/Bonevski/DBLK/wiki/1.-Abgabe)
+[Back to First Submission](https://github.com/Bonevski/DBLK/wiki/First-Submission)
