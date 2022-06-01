@@ -9,7 +9,7 @@ Documentation Architecture Diagram:
 
 The three-layer-architecture was discussed within the group and later drawn by Stefan, with consistent input by the other group members.
 
-As seen in the diagram we decided to use three databases to create mostly independent interfaces, the “User DB”-data, the “Room DB”- and the ”Booking DB”. Each of them is connected to a consistent named manager thru a interface “IUserPersistence”, “IRoomPersistence” and “IBookingDB”.  The database are only editable by its own managers, the “Booking Manager” will use data out of all databases to enable unique bookings and save them into the “Booking DB”. The reason behind this is that most of the day to day data writing will be done in the “Booking DB” while the “User DB” and  “Room DB” are only edited when new users/rooms are registered, existing ones are changed.
-The three managers are connected thru a single interface to the “User UI”.
+As seen in the diagram we decided to use three databases to create mostly independent interfaces, the “User DB”-data, the “Room DB”- and the ”Booking DB”. Each of them is connected to a consistent named manager thrugh a interface “IUserPersistence”, “IRoomPersistence” and “IBookingDB”.  The database are only editable by its own managers, the “Booking Manager” will use data out of all databases to enable unique bookings and save them into the “Booking DB”. The reason behind this is that most of the day to day data writing will be done in the “Booking DB” while the “User DB” and  “Room DB” are only edited, when new users/rooms are registered or existing ones are changed.
+The three managers are connected thrugh a single interface to the “User UI”.
 
 return to second submission [Second Submission](https://github.com/Bonevski/DBLK/wiki/Second-Submission)
