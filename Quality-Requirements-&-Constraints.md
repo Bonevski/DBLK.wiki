@@ -1,29 +1,22 @@
-**## Qualitätsanforderungen**
+**Quality requirements**
 
-**Funktionelle Eignung**
-Das System umfasst die Funktion Räume der Hochschule anzuzeigen und wenn frei Blockweise zu buchen. Es wird Studenten und Lehrkräften der Hochschule zur Verfügung gestellt.
+**Functional suitability** The system includes the function of displaying rooms of the university and booking them by block when free. It is made available to students and faculty of the university.
 
-**Verlässlichkeit**
-Wir achten hierbei darauf, dass das System für die Raumbuchung zuverlässig läuft. Dadurch sollen keine doppelten Raumbuchungen möglich sein oder der Benutzer einer anderen Hochschule sich einen Raum mieten können.
+**Reliability **We make sure that the system for room booking runs reliably. This means that no duplicate room bookings should be possible or that users from another university should be able to rent a room.
 
-**Bedienbarkeit**
-Das System soll leicht zu bedienen sein, hierbei wird es Benutzerfreundlich eingestellt, sodass Benutzer, die vorher wenig Computererfahrung haben, in der Lage sind einen Raum ohne Probleme zu buchen oder zu stornieren.
+**Ease of use **The system should be easy to use, so it is set up in a user-friendly way, so that users who have little computer experience before are able to book or cancel a room without any problems.
 
-**Leistungsfähigkeit**
-Wir achten durch tägliche Überwachung darauf, dass das System seine volle Leistung erbringt und es nicht dazu kommt, dass Benutzer z.B. nicht auf die Seite zugreifen können.
+**Performance** We will ensure through daily monitoring that the system is performing at its full capacity and that it does not cause users to be unable to access the site, for example.
 
-**Sicherheit**
-Das System wird dafür sorgen, dass ihre Daten vertraulich aufbewahrt werden. Außerdem wird dafür gesorgt, dass nicht Registrierte Benutzer keinen Zugriff haben um sich einen Raum zu buchen oder auch zu sehen wer wann welchen Raum gebucht hat.
+**Security **The system will ensure that their data is kept confidential. It will also ensure that non-registered users do not have access to book a room or to see who has booked which room and when.
 
-**Kompatibilität**
-Es wäre wünschenswert, wenn das Raumbuchungssystem kompatibel auf Mobilgeräten und verschiedenen Betriebssystemen wäre, so dass es möglichst weitflächig genutzt werden kann.
-Im Rahmen des Praktikums wird sich auf die Ausführbarkeit auf Java Compilern beschränkt.
+**Compatibility **It would be desirable if the room booking system was compatible on mobile devices and different operating systems so that it can be used as widely as possible. In the context of the internship, the focus will be on executability on Java compilers.
 
-**Wartbarkeit**
-Code und Funktionen sollen in vernünftigem Maße kommentiert werden. 
+**Maintainability **Code and functions should be commented to a reasonable extent.
 
-**Übertragbarkeit**
-Es ist nicht geplant, das die Software ausserhalb der Fh SWF Hagen benutzt wird. Sollte Sie erfolgreich sein, wären die anderen Standorte der FH vielleicht interessiert, das System zu übernehmen. Andere Hochschulen mit einem HisOne System könnten auch interessiert sein.
-Das Sytem könnte auch für Tischreservierungen oder Kinoreservierung umgebaut werden.
+**Transferability **It is not planned to use the software outside the Fh SWF Hagen. Should it be successful, other UAS sites might be interested in adopting the system. Other universities with a HisOne system might also be interested. The system could also be modified for table reservations or cinema reservations.
+
+Translated with www.DeepL.com/Translator (free version)
+version 0.2A changed language to english
 
 [Back to First Submission](https://github.com/Bonevski/DBLK/wiki/First-Submission)
