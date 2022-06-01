@@ -7,4 +7,4 @@ Mithilfe des Raumbuchungssystem ist es nicht nur für die Studenten möglich ein
 
 
 
-[Back to 1. Abgabe](https://github.com/Bonevski/DBLK/wiki/1.-Abgabe)
+[Back to First Submission](https://github.com/Bonevski/DBLK/wiki/First-Submission)
