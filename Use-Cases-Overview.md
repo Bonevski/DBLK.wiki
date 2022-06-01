@@ -120,4 +120,4 @@ Quality Requirements and Constraints:
 Nur befugten Zugriff gestatten
 
 
-[Back to 1. Abgabe](https://github.com/Bonevski/DBLK/wiki/1.-Abgabe)
+[Back to First Submission](https://github.com/Bonevski/DBLK/wiki/First-Submission)
