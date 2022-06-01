@@ -26,4 +26,4 @@ Code und Funktionen sollen in vernünftigem Maße kommentiert werden.
 Es ist nicht geplant, das die Software ausserhalb der Fh SWF Hagen benutzt wird. Sollte Sie erfolgreich sein, wären die anderen Standorte der FH vielleicht interessiert, das System zu übernehmen. Andere Hochschulen mit einem HisOne System könnten auch interessiert sein.
 Das Sytem könnte auch für Tischreservierungen oder Kinoreservierung umgebaut werden.
 
-[Back to 1. Abgabe](https://github.com/Bonevski/DBLK/wiki/1.-Abgabe)
+[Back to First Submission](https://github.com/Bonevski/DBLK/wiki/First-Submission)
