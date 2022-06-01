@@ -1,7 +1,7 @@
 Welcome to the DBLK wiki!
 
 
-Find our first Draft here:
-[Erste Abgabe](https://github.com/Bonevski/DBLK/wiki/1.-Abgabe)
+Find our first Submission here:
+[First Submission](https://github.com/Bonevski/DBLK/wiki/First-Submission)
 
-Find our second Draft here: [Zweite Abgabe](https://github.com/Bonevski/DBLK/wiki/2.-Abgabe)
+Find our second Submission here: [Second Submission](https://github.com/Bonevski/DBLK/wiki/Second-Submission)
