@@ -9,3 +9,8 @@ Booked time slots will be represented by userIDs written into the slots, availab
 
 
 return to second subimission [Second Submission](https://github.com/Bonevski/DBLK/wiki/Second-Submission)
+
+
+Known issues:
+errors in Diagramm:
+- arraylist<Interger>
