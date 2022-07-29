@@ -13,109 +13,11 @@ Our presention used this structure:
 7. Lessions learned
 
 
+1. Use Case Diagram
 
-f
- f
-f 
- f 
- f 
- f
- f
- f
- f
+We used a new Use Case Diagram:
 
-
-f 
-
-f
-
-f
-
-f
-
-f
-
-f
-
-f
-
-f
-
-
-
-f
-
-f
-
-f
-
-f
-
-f
-
-f
-
-f
-
-
-
-f
-
-f
-
-f
-
-f
-
-f
-
-f
-
-f
-
-f
-
-
-f
-
-f
-
-f
-
-f
-
-f
-
-f
-
-f
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-eqgl,+ew
-
-
+![grafik](https://user-images.githubusercontent.com/102671426/181745088-b8a7c988-4cb7-49dd-b3b0-9750312344b4.png)
 
 
 [Back to top](https://github.com/Bonevski/DBLK/wiki/Third-Submission)
