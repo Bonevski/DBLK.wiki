@@ -19,6 +19,7 @@ We used a new Use Case Diagram:
 
 ![grafik](https://user-images.githubusercontent.com/102671426/181745088-b8a7c988-4cb7-49dd-b3b0-9750312344b4.png)
 
+which is an evolution to the one used before [Use Case Submission 2](https://github.com/Bonevski/DBLK/wiki/Use-Cases-Overview)
 
 [Back to top](https://github.com/Bonevski/DBLK/wiki/Third-Submission)
 
