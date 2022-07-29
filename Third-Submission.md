@@ -23,9 +23,27 @@ which is an evolution to the one used before [Use Case Submission 2](https://git
 
 
 2. Detailed Use Case: "create user"
-Chris overhaules the Use Cases, here is the one use in the presentation:
+Chris overhauled the Use Cases, here is the one use in the presentation:
 
 ![grafik](https://user-images.githubusercontent.com/102671426/181747332-91d75def-0a58-4caf-bcf1-8284f5af3c01.png)
+
+[Back to top](https://github.com/Bonevski/DBLK/wiki/Third-Submission)
+
+3. Demo of the Use Case in IntelliJ
+Sasha held the Demo of the Code so far. 
+The Code had its limitations, of which we knew, but was commented on rather friendly.
+
+4. Architecture Model
+Stefan overhauled the Architecture Model to bring it on par with the State of programming.
+
+We used this version in the presentation:
+
+![grafik](https://user-images.githubusercontent.com/102671426/181750103-291f4acf-f755-454a-b228-52dd0fdcf330.png)
+
+
+
+
+
 
 [Back to top](https://github.com/Bonevski/DBLK/wiki/Third-Submission)
 
