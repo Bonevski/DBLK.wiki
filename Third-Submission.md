@@ -40,8 +40,27 @@ We used this version in the presentation:
 
 ![grafik](https://user-images.githubusercontent.com/102671426/181750103-291f4acf-f755-454a-b228-52dd0fdcf330.png)
 
+5. Presentation of the "create user" Code
+here again Sascha held the presentation of the Code. Given the limitations of the actual written Code, he showed different parts of it, and how we planned to connect it.
 
+6. Use Case Test
+Firat showed the Black-Box-Testing he had done:  
+![grafik](https://user-images.githubusercontent.com/102671426/181763509-0bd17493-373b-41bf-9dab-599914f2172f.png)
+![grafik](https://user-images.githubusercontent.com/102671426/181763550-c5ed3a96-67b6-4587-9c70-adc84541895f.png)
 
+[Back to top](https://github.com/Bonevski/DBLK/wiki/Third-Submission)
+
+7. Lessions learned
+The last topic was what we had learned about creating software and working together as a team.
+
+We had the following Topics that where pointed out by the whole Team:
+
+• Ask promptly in case of ambiguity
+• Get lost in details
+• Work in iterations
+• Aim to work "cleaner"
+• Question understanding
+• Define deadlines
 
 
 
