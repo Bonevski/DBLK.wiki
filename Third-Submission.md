@@ -21,5 +21,11 @@ We used a new Use Case Diagram:
 
 which is an evolution to the one used before [Use Case Submission 2](https://github.com/Bonevski/DBLK/wiki/Use-Cases-Overview)
 
+
+2. Detailed Use Case: "create user"
+Chris overhaules the Use Cases, here is the one use in the presentation:
+
+![grafik](https://user-images.githubusercontent.com/102671426/181747332-91d75def-0a58-4caf-bcf1-8284f5af3c01.png)
+
 [Back to top](https://github.com/Bonevski/DBLK/wiki/Third-Submission)
 
