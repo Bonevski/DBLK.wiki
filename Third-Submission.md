@@ -48,19 +48,17 @@ Firat showed the Black-Box-Testing he had done:
 ![grafik](https://user-images.githubusercontent.com/102671426/181763509-0bd17493-373b-41bf-9dab-599914f2172f.png)
 ![grafik](https://user-images.githubusercontent.com/102671426/181763550-c5ed3a96-67b6-4587-9c70-adc84541895f.png)
 
-[Back to top](https://github.com/Bonevski/DBLK/wiki/Third-Submission)
-
 7. Lessions learned
 The last topic was what we had learned about creating software and working together as a team.
 
 We had the following Topics that where pointed out by the whole Team:
 
-• Ask promptly in case of ambiguity
-• Get lost in details
-• Work in iterations
-• Aim to work "cleaner"
-• Question understanding
-• Define deadlines
+* Ask promptly in case of ambiguity
+* Get lost in details
+* Work in iterations
+* Aim to work "cleaner"
+* Question understanding
+* Define deadlines
 
 
 
