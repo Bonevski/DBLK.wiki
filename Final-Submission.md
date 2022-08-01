@@ -1,6 +1,6 @@
 This is the Final submisson.
 
-The content of the presentation is in the [third submisson](https://github.com/Bonevski/DBLK/wiki/Third-Submission) in the Wiki and the full presentation as a power point uploaded [here](https://github.com/Bonevski/DBLK/files/9235663/Presentation.pptx).
+The content of the presentation is in the [third submisson](https://github.com/Bonevski/DBLK/wiki/Third-Submission) in the wiki and the full presentation as a power point uploaded [here](https://github.com/Bonevski/DBLK/files/9235663/Presentation.pptx).
 
 
 Reworked:
