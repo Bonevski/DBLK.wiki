@@ -13,6 +13,6 @@ Known Issues:
 * Architecture Model needs rework
 * //TODO in Code
 * Testing incomplete
-* UI incomplete
+* UI incomplete (same issue as in UML class model below)
 * Booking incomplete
-* UML class model (existing methods were not used but new ones implemented with same purpose, prob. bc of static non static issue)
+* UML class model (existing methods were not used but new ones implemented with same purpose, bc of static non static issue)
