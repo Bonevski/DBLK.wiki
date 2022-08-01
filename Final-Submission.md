@@ -11,8 +11,7 @@ Use Case Diagram v4
 This are the latest detailed Use Cases: 
 
 ![grafik](https://user-images.githubusercontent.com/95695977/182167903-ab479e91-fce2-4e71-9c97-174f7f682c0f.png)
-
- UC01 - List all rooms status v2
+UC01 - List all rooms status v2
 
 
 
