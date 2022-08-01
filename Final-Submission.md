@@ -1,6 +1,6 @@
 This is the Final submisson.
 
-### This is the latest UML Class Diagramm(v4): 
+### This is the latest Use Case Diagram(v4): 
 
 
 ![grafik](https://user-images.githubusercontent.com/95695977/182167196-456a5022-0619-4d33-aabb-6ca2a06d21ba.png)
