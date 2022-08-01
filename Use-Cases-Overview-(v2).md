@@ -1,4 +1,4 @@
-A previous Version can be found [here](https://github.com/Bonevski/DBLK/wiki/Use-Cases-Overview-(v1)).
+A previous version can be found [here](https://github.com/Bonevski/DBLK/wiki/Use-Cases-Overview-(v1)).
 
 ### This is the latest Use Case Diagram(v4): 
 
