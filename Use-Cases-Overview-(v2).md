@@ -18,4 +18,5 @@
 
 ![grafik](https://user-images.githubusercontent.com/95695977/182169293-668e813b-3199-40e9-a49b-682ad23955ad.png)
 
-
+Known Issues:
+1. Code does not completely match the use cases yet.
