@@ -9,7 +9,7 @@ Reworked:
 
 
 * [Use Cases Overview](https://github.com/Bonevski/DBLK/wiki/Use-Cases-Overview-(v2))
-* [Domain Model](https://github.com/Bonevski/DBLK/wiki/Domain-Model-v2)
+* [Domain Model](https://github.com/Bonevski/DBLK/wiki/Domain-Model-(v2))
 
 Known Issues:
 * Architecture Model needs rework
