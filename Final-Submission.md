@@ -3,7 +3,7 @@ This is the [Final Submission](https://github.com/Bonevski/DBLK/files/9237338/Fi
 
 The content of the presentation is in the [third submisson](https://github.com/Bonevski/DBLK/wiki/Third-Submission) in the wiki and the full presentation as a power point uploaded [here](https://github.com/Bonevski/DBLK/files/9235663/Presentation.pptx).
 
-The Code as [Zip](https://github.com/Bonevski/DBLK/files/9237280/DBLK.zip).
+The [Code](https://github.com/Bonevski/DBLK/files/9237280/DBLK.zip) as Zip.
 
 
 Reworked:
