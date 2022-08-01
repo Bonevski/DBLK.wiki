@@ -1,23 +1,5 @@
 This is the Final submisson.
 
-### This is the latest Use Case Diagram(v4): 
-
-
-![grafik](https://user-images.githubusercontent.com/95695977/182167196-456a5022-0619-4d33-aabb-6ca2a06d21ba.png)
-
-
-### This are the latest Detailed Use Cases: 
-
-![grafik](https://user-images.githubusercontent.com/95695977/182167903-ab479e91-fce2-4e71-9c97-174f7f682c0f.png)
-
-![grafik](https://user-images.githubusercontent.com/95695977/182168915-7cf1c80c-1d9b-49e9-ae8e-4657d94aff67.png)
-![grafik](https://user-images.githubusercontent.com/95695977/182168961-e7b3e3ce-4e08-43fe-b5b1-d2b3e36e654f.png)
-
-![grafik](https://user-images.githubusercontent.com/95695977/182169146-5fef25ea-cd43-4b3f-aed6-f2cbda5da760.png)
-![grafik](https://user-images.githubusercontent.com/95695977/182169213-a6f42aa5-a9e5-450d-a87a-7603cd3b6f6f.png)
-
-
-![grafik](https://user-images.githubusercontent.com/95695977/182169293-668e813b-3199-40e9-a49b-682ad23955ad.png)
-
-
+Here you can find our reworked use case diagram and detailed use cases: 
+[Use Cases Overview v2](https://github.com/Bonevski/DBLK/wiki/Use-Cases-Overview-(v2))
 
