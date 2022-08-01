@@ -11,6 +11,7 @@ Reworked:
 
 Known Issues:
 * Architecture Model needs rework
+* language inconsistent
 * //TODO in Code
 * Testing incomplete
 * UI incomplete (same issue as in UML class model below)
